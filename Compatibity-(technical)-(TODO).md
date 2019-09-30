@@ -1,3 +1,5 @@
+# Custom infiltration risks
+
 Each risk corresponds to a single SitRep. For this guide, we will make `LowVisibility` (one of the cut WOTC SitReps) into a risk
 
 *Note: this guide doesn't cover how to make/configure a SitRep*
