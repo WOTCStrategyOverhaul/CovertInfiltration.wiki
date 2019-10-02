@@ -3,12 +3,8 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 
 * Long War of the Chosen
 * Instant Avenger Menus
-* Hybrid Soldiers
+* Non-Skirmisher ADVENT Hybrids
 * Immersive Strategy Layer
-
-# Integrated mods
-Mods that have been included inside CI's own code, and should not be installed separately.
-
 * Multiple Covert Actions
 
 # Discouraged mods
