@@ -16,7 +16,7 @@ Welcome to the Covert Infiltration wiki!
 
 ## Missions
 
-* 
+* Many missions 
 
 ## Activity chains
 
@@ -28,6 +28,13 @@ Welcome to the Covert Infiltration wiki!
 * When the Ring is built for the first time, you are able to assign orders instantly (no need to wait for supply drop). This is one time bonus
 * Staffing an engineer in the Ring now unlocks an additional wildcard order slot
 * The GTS now has 2 rookie training slots
+
+## Items
+
+* Most items are now built individually
+* New T1.5 armor: Civilian Disguise. Enhances mobility, stealth and infiltration time but offers very little protection 
+* New T2 armor: ADVENT Disguise. Increases protection compared to Civilian Disguise but doesn't offer mobility bonus. Wearer is immune to detection by lamp posts
+* New T3 armor: Holographic Disguise. Ultimate disguise, offering stealth, infitration and mobility bonuses, without compromising on survivability
 
 ## Misc
 
