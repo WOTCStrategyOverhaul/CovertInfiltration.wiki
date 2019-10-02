@@ -73,5 +73,6 @@ Welcome to the Covert Infiltration wiki!
 * In-game tutorial for new features
 * Controller support
 * New opportunities on Geoscape use WOTC's notifications UI, making it less annoying when you get many opportunities
+* The cost of hiring rookies has been doubled across the board
 
 **IMPORTANT**: You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
