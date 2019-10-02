@@ -29,7 +29,14 @@ Welcome to the Covert Infiltration wiki!
 * The optional slots incur additional penalty to infiltration duration and max possible infiltration. This penalty can be removed via GTS upgrades
 * Infiltrating above 100% reduces the chance of Chosen presence on the mission
 * The infiltration UI now indicates the chance for chosen presence
-* 
+
+### SitReps
+
+* SitReps have been completely reworked. For infiltration missions, there is no more random roll
+* Infiltrations can have special risks - "flat risks". They aren't negated by bringing better gear and if triggered, add a negative SitRep to the mission
+* Infiltrating above 100% gives bonuses in 33% steps. The first bonus will always remove the risks (if present)
+* The bonuses (except for risk removal) are positive SitReps
+* For assault missions, there is a 50/50 chance to not get any SitReps or get 1 risk and 1 tier 1 bonus
 
 ## Activity chains
 
