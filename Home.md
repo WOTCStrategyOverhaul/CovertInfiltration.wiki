@@ -1,6 +1,6 @@
 Welcome to the Covert Infiltration wiki!
 
-# Mod features (TODO)
+# Mod features
 
 ## Covert actions
 
@@ -27,6 +27,7 @@ Welcome to the Covert Infiltration wiki!
 * The expiration timer is stopped when you deploy your squad, but if you pull them out, the opportunity will be lost 
 * When infiltrating, you must bring at least 4 people and 2 slots are optional
 * The optional slots incur additional penalty to infiltration duration and max possible infiltration. This penalty can be removed via GTS upgrades
+* Bondmates slightly reduce the infiltration duration, based on the bond level
 * Infiltrating above 100% reduces the chance of Chosen presence on the mission
 * The infiltration UI now indicates the chance for chosen presence
 
@@ -51,7 +52,9 @@ Welcome to the Covert Infiltration wiki!
 ### Complications
 
 * Complications are chain-wide risks with strategic implications
-* **TODO: document individual complications**
+* "Reward Interception": the reward from last mission is halved and an additional mission must be successfully completed to gain these rewards back 
+* "Chosen Surveillance": completing the chain will increase Chosen's knowledge
+* "Open Provocation": completing the chain reduces retaliation timer
 
 ## Facilities
 
@@ -74,5 +77,6 @@ Welcome to the Covert Infiltration wiki!
 * Controller support
 * New opportunities on Geoscape use WOTC's notifications UI, making it less annoying when you get many opportunities
 * The cost of hiring rookies has been doubled across the board
+* Tutorial and L&A campaign options are disabled when CI is enabled
 
 **IMPORTANT**: You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
