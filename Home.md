@@ -66,10 +66,12 @@ Welcome to the Covert Infiltration wiki!
 * Most items are now built individually
 * New T1.5 armor: Civilian Disguise. Enhances mobility, stealth and infiltration time but offers very little protection 
 * New T2 armor: ADVENT Disguise. Increases protection compared to Civilian Disguise but doesn't offer mobility bonus. Wearer is immune to detection by lamp posts
-* New T3 armor: Holographic Disguise. Ultimate disguise, offering stealth, infitration and mobility bonuses, without compromising on survivability
+* New T3 armor: Holographic Disguise. Ultimate disguise, offering stealth, infiltration and mobility bonuses, without compromising on survivability
 
 ## Misc
 
 * In-game tutorial for new features
 * Controller support
-* 
+* New opportunities on Geoscape use WOTC's notifications UI, making it less annoying when you get many opportunities
+
+**IMPORTANT**: You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
