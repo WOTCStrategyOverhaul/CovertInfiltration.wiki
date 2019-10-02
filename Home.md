@@ -5,18 +5,31 @@ Welcome to the Covert Infiltration wiki!
 ## Covert actions
 
 * You can now run unlimited covert actions at the same time
+* All covert actions are now visible on the Geoscape
+* There is a brand new UI for managing Covert Ops from Geoscape
+* Squad Select screen is used for loadout of Covert Actions
 * Soldiers no longer recover will while on covert action
 * Soldiers can now get tired for going on covert actions
 * Time to complete Covert Action now increases the more people and better gear you bring
 * The better gear you bring, the lower are the chances of risks
 * The risk chance UI is now in 5 steps instead of 3
 * Covert actions can now expire
-* All covert actions are now visible on the Geoscape
+* The expiration timer is stopped when you deploy your squad
 * There is now a Geoscape nameplate for ongoing Covert Actions, as well as an expiration bar (for those that expire)
+* Ongoing Covert Actions can now be canceled for intel cost. Doing so requires Avenger to fly to the operation site. Furthermore, you also lose the opportunity (except for Golden Path CAs, like the Chosen hunts)
 
 ## Missions
 
-* Many missions 
+* The squad size is fixed at 6
+* Many missions now need to be infiltrated
+* Infiltration begins as a Covert Action and transition to a mission at 100%
+* You can launch the mission at 100% infiltration
+* The expiration timer is stopped when you deploy your squad, but if you pull them out, the opportunity will be lost 
+* When infiltrating, you must bring at least 4 people and 2 slots are optional
+* The optional slots incur additional penalty to infiltration duration and max possible infiltration. This penalty can be removed via GTS upgrades
+* Infiltrating above 100% reduces the chance of Chosen presence on the mission
+* The infiltration UI now indicates the chance for chosen presence
+* 
 
 ## Activity chains
 
@@ -28,6 +41,7 @@ Welcome to the Covert Infiltration wiki!
 * When the Ring is built for the first time, you are able to assign orders instantly (no need to wait for supply drop). This is one time bonus
 * Staffing an engineer in the Ring now unlocks an additional wildcard order slot
 * The GTS now has 2 rookie training slots
+* Squad Size upgrades in GTS have been converted to remove penalty for optional slots in infiltrations
 
 ## Items
 
