@@ -37,10 +37,21 @@ Welcome to the Covert Infiltration wiki!
 * Infiltrating above 100% gives bonuses in 33% steps. The first bonus will always remove the risks (if present)
 * The bonuses (except for risk removal) are positive SitReps
 * For assault missions, there is a 50/50 chance to not get any SitReps or get 1 risk and 1 tier 1 bonus
+* **TODO: document individual SitReps**
 
 ## Activity chains
 
-* 
+* Activity Chains is a completely new mechanic (inspired by LW2's liberation chains) which represents big operations by the resistance
+* A chain consists of 1+ stages, where a stage can be an assault mission, infiltration or a Covert Action
+* The major chain rewards are awarded after successfully completing the last stage, but going on intermediary stages is also beneficial as you gain XP
+* Most missions come from chains. Exceptions are retaliations, AVATAR project facilities and Golden Path missions
+* Most activity chains spawn as you pass time in Geoscape. The bigger your resistance network is, the more often opportunities will appear
+* Special overview UI for chains, accessible via Commander's Quarters as well as a hotlink when looking at an Activity 
+
+### Complications
+
+* Complications are chain-wide risks with strategic implications
+* **TODO: document individual complications**
 
 ## Facilities
 
@@ -61,3 +72,4 @@ Welcome to the Covert Infiltration wiki!
 
 * In-game tutorial for new features
 * Controller support
+* 
