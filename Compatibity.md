@@ -1,4 +1,4 @@
-# Incompatible mods
+# Incompatible and/or integrated mods
 Mods that will not operate well with CI and may cause technical issues. Do not use these.
 
 * Long War of the Chosen (obviously)
