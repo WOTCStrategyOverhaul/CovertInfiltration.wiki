@@ -70,6 +70,8 @@ Welcome to the Covert Infiltration wiki!
 * New T1.5 armor: Civilian Disguise. Enhances mobility, stealth and infiltration time but offers very little protection 
 * New T2 armor: ADVENT Disguise. Increases protection compared to Civilian Disguise but doesn't offer mobility bonus. Wearer is immune to detection by lamp posts
 * New T3 armor: Holographic Disguise. Ultimate disguise, offering stealth, infiltration and mobility bonuses, without compromising on survivability
+* The Lock and Load resistance order (ability to remove weapon mods) is now always enabled (and as such was removed from the pool)
+* Added a button to drop the Weapon attachment to the attachements UI
 
 ## Misc
 
