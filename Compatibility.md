@@ -17,4 +17,4 @@ Mods that fit well both technically and thematically with CI.
 
 * Pyrrhic Victories (hit and run)
 * Robots on Covert Actions (they can go on infils, but this mod is needed for CAs)
-* Starting SPARK (makes gatecrasher easier and more fun)
+* Mission Overhaul (makes some great changes to mission types)
