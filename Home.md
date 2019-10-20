@@ -17,6 +17,7 @@ Welcome to the Covert Infiltration wiki!
 * The expiration timer is stopped when you deploy your squad
 * There is now a Geoscape nameplate for ongoing Covert Actions, as well as an expiration bar (for those that expire)
 * Ongoing Covert Actions can now be canceled for intel cost. Doing so requires Avenger to fly to the operation site. Furthermore, you also lose the opportunity (except for Golden Path CAs, like the Chosen hunts)
+* Ambushes can now take place on non-abandoned plot types
 
 ## Missions
 
