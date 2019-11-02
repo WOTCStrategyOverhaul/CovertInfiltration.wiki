@@ -1,3 +1,5 @@
+Note: This is still WIP
+
 # Custom infiltration risks
 
 Each risk corresponds to a single SitRep. For this guide, we will make `LowVisibility` (one of the cut WOTC SitReps) into a risk
@@ -49,3 +51,13 @@ RiskName="Low Visibility"
 The risk will now be added to the standard rotation, just like CI's own risks are. If the associated SitRep has a force level restriction, it will also be accounted for when rolling the risks
 
 Also, note that the risks pool is used to pick the negative SitRep for the assault mission
+
+# Custom infiltration bonuses
+
+TODO
+
+# Mission mods
+
+## XP scaling system
+
+TODO
