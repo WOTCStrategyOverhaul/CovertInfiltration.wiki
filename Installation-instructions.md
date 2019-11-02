@@ -1,1 +1,39 @@
-TODO
+When the mod will leave the Beta stage, it will published on workshop. However, until then, you need to install it manually.
+
+# Prepare dependencies
+
+* **WOTC** and **TLE** steam DLCs are required
+* Subscribe to [Open Squad Select at any time](https://steamcommunity.com/sharedfiles/filedetails/?id=1529472981)
+* Subscribe to [robojumper's Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=1122974240)
+* **Unsubscribe** from [X2WOTCCommunityHighlander](https://steamcommunity.com/workshop/filedetails/?id=1134256495) and [[BETA] X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257)
+
+## Installation of main mod
+
+1) Download the zipped mod from the [releases](https://github.com/WOTCStrategyOverhaul/CovertInfiltration/releases) section, as well as the linked highlander build/zip.
+2) Extract the zips into `[steam install folder]\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods`. If the `Mods` folder doesn't exist, create it. It should look like this (note that the folder names must be exact):
+
+![](https://i.imgur.com/aXWU5BZ.png)
+
+3) Enable the 2 mods in the launcher
+4) Enjoy the game :)
+
+## Installation of bridges
+
+Bridge mods are installed the same way as the main mod. This is how your `Mods` folder will look like:
+
+![](https://i.imgur.com/6eN90AU.png)
+
+## FAQ
+
+### Why can't you put it on workshop now?
+
+* While we are in the Beta stage, we make changes to how state is tracked internally. This will break workshop saves, as it pushes updates automatically to everyone
+* The current published Highlander doesn't include all features required for this mod to work. Additionally, we may need to add new features to the Highlander during the development and we cannot afford waiting for a new release
+
+### Why is TLE required?
+
+It isn't a hard requirement, but the game will spew out a lot of warnings if it's absent. We are planning to make it completely optional in next releases
+
+### I play on Mac/Linux and I cannot use local mods
+
+Ping one of admins on discord and we will help you
