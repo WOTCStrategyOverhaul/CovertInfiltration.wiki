@@ -61,3 +61,5 @@ TODO
 ## XP scaling system
 
 TODO
+
+# Adjusting items to be built individually
