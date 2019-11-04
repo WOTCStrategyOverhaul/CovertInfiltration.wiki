@@ -10,7 +10,7 @@ Each risk corresponds to a single SitRep. For this guide, we will make `LowVisib
 Add entry to `XComInfiltration.ini` like
 ```ini
 [CovertInfiltration.X2Helper_Infiltration]
-+FlatRiskSitReps=(FlatRiskName="CovertActionRisk_[SitRep name]", SitRepName="[SitRep name]")
++FlatRiskSitReps=(FlatRiskName="CovertActionRisk_{SitRep name}", SitRepName="{SitRep name}")
 ```
 
 In our example:
@@ -22,7 +22,7 @@ In our example:
 ### Step 2
 Add entry to `XComGameBoard.ini` to configure the chances
 ```ini
-[CovertActionRisk_[SitRep name] X2CovertActionRiskTemplate]
+[CovertActionRisk_{SitRep name} X2CovertActionRiskTemplate]
 +MinChanceToOccur=25
 +MaxChanceToOccur=75
 ```
@@ -37,7 +37,7 @@ In our example:
 ### Step 3
 Add localized display name for the risk. It goes inside `XComGame` package (`XComGame.int` for English)
 ```ini
-[CovertActionRisk_[SitRep name] X2CovertActionRiskTemplate]
+[CovertActionRisk_{SitRep name} X2CovertActionRiskTemplate]
 RiskName="[Human readable name for the risks UI]"
 ```
 
