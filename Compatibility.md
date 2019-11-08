@@ -3,7 +3,6 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 
 * Long War of the Chosen (obviously)
 * Instant Avenger Menus (crashes the game)
-* Non-Skirmisher ADVENT Hybrids (breaks the game)
 * Immersive Strategy Layer (crashes the game)
 * Multiple Covert Actions (already integrated)
 
