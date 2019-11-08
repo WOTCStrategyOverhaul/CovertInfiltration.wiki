@@ -16,6 +16,9 @@ Welcome to the Covert Infiltration wiki!
 * There is now a Geoscape nameplate for ongoing Covert Actions, as well as an expiration bar (for those that expire)
 * Ongoing Covert Actions can now be canceled for intel cost
 * Ambushes can now take place on non-abandoned plot types
+* Several Covert Actions removed, such as Rescue Scientist and Rescue Engineer
+* The promotion slot reward has been removed
+* New Covert Actions added
 
 ## Missions
 
@@ -73,11 +76,13 @@ Welcome to the Covert Infiltration wiki!
 ## Misc
 
 * In-game tutorial for new features
-* Controller support
-* New opportunities on Geoscape use WOTC's notifications UI instead of a full popup, making it less annoying when you get many opportunities
+* Tutorial and L&A campaign options are disabled when CI is enabled
+* Full controller support
+* New opportunities on Geoscape use WOTC's notifications UI instead of a full popup, making it less annoying
 * The cost of hiring rookies has been doubled across the board
 * The starting soldier count has been upped to 16
 * The Avenger now has a crew size limit that can be increased by building upgrades in the Crew Quarters
-* Tutorial and L&A campaign options are disabled when CI is enabled
+* Many Points of Interest have been removed and some new ones added
+* The scan time of Points of Interest have been upped from 5-7 days to 10-13 days
 
 **IMPORTANT**: You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
