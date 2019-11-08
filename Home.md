@@ -1,11 +1,5 @@
 Welcome to the Covert Infiltration wiki!
 
-# Quick Tips
-
-* You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
-* Make sure you keep some soldiers in reserve. You never know when ADVENT might decide to launch a retaliatory strike
-* The soldiers, scientists, and engineers you can have are limited by the Avenger's Crew Size. You can increase this limit by building upgrades in the **Crew Quarters** (room below the command deck)
-
 # Mod Features
 
 ## Covert Actions
@@ -20,7 +14,7 @@ Welcome to the Covert Infiltration wiki!
 * The more people and better gear you bring, the lower the chances of triggering risks
 * The risk chance UI is now in 5 breakpoints instead of 3
 * There is now a Geoscape nameplate for ongoing Covert Actions, as well as an expiration bar (for those that expire)
-* Ongoing Covert Actions can now be canceled for intel cost
+* Ongoing Covert Actions can now be canceled for intel cost. Doing so requires Avenger to fly to the operation site. Furthermore, you also lose the opportunity (except for Golden Path CAs, like the Chosen hunts)
 * Ambushes can now take place on non-abandoned plot types
 * Several Covert Actions removed, such as Rescue Scientist and Rescue Engineer
 * The promotion slot reward has been removed
@@ -41,10 +35,12 @@ Welcome to the Covert Infiltration wiki!
 
 ### SitReps
 
-* SitReps have been completely reworked
-* For infiltration missions, there is no more random roll
-* Infiltrations can have risks that if triggered, add a negative SitRep to the mission
-* Infiltrating above 100% gives bonuses such as removing negative SitReps or adding positive ones
+* SitReps have been completely reworked. For infiltration missions, there is no more random roll
+* Infiltrations can have special risks - "flat risks". They aren't negated by bringing better gear and if triggered, add a negative SitRep to the mission
+* Infiltrating above 100% gives bonuses in 33% steps. The first bonus will always remove the risks (if present)
+* The bonuses (except for risk removal) are positive SitReps
+* For assault missions, there is a 50/50 chance to not get any SitReps or get 1 risk and 1 tier 1 bonus
+* **TODO: document individual SitReps**
 
 ## Activity Chains
 
@@ -58,8 +54,10 @@ Welcome to the Covert Infiltration wiki!
 ### Complications
 
 * Complications are chain-wide risks with strategic implications
-* A negative strategic effect is triggered upon completion of the Chain
-* For example, "Open Provocation" reduces the Retaliation timer
+* A negative strategic effect is rolled for upon completion of the Chain
+* "Reward Interception": the reward from last mission is halved and an additional mission must be successfully completed to gain these rewards back
+* "Chosen Surveillance": completing the chain will increase Chosen's knowledge
+* "Open Provocation": completing the chain reduces retaliation timer
 
 ## Facilities
 
@@ -90,3 +88,8 @@ Welcome to the Covert Infiltration wiki!
 * The Avenger now has a crew size limit that can be increased by building upgrades in the Crew Quarters
 * Many Points of Interest have been removed and some new ones added
 * The scan time of Points of Interest have been upped from 5-7 days to 10-13 days
+
+# Notes
+
+* You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
+* Make sure you keep some soldiers in reserve. You never know when ADVENT might decide to launch a retaliatory strike
