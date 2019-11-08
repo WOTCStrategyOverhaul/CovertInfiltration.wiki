@@ -1,5 +1,10 @@
 Welcome to the Covert Infiltration wiki!
 
+# Quick Tips
+
+* You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
+* The soldiers, scientists, and engineers you can have on the Avenger are limited by the Crew Size cap. You can increase this limit by building upgrades in the Crew Quarters (room below the command deck)
+
 # Mod features
 
 ## Covert Actions
@@ -84,5 +89,3 @@ Welcome to the Covert Infiltration wiki!
 * The Avenger now has a crew size limit that can be increased by building upgrades in the Crew Quarters
 * Many Points of Interest have been removed and some new ones added
 * The scan time of Points of Interest have been upped from 5-7 days to 10-13 days
-
-**IMPORTANT**: You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
