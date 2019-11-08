@@ -1,8 +1,8 @@
-When the mod will leave the Beta stage, it will published on workshop. However, until then, you need to install it manually.
+When the mod leaves the Beta stage, it will published on the Steam Workshop. However, until then, you will need to install it manually.
 
 # Prepare dependencies
 
-* **WOTC** and **TLE** steam DLCs are required
+* **WOTC** and **TLP** DLCs are required
 * Subscribe to [Open Squad Select at any time](https://steamcommunity.com/sharedfiles/filedetails/?id=1529472981)
 * Subscribe to [robojumper's Squad Select](https://steamcommunity.com/sharedfiles/filedetails/?id=1122974240)
 * **Unsubscribe** from [X2WOTCCommunityHighlander](https://steamcommunity.com/workshop/filedetails/?id=1134256495) and [[BETA] X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257)
