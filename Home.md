@@ -3,9 +3,10 @@ Welcome to the Covert Infiltration wiki!
 # Quick Tips
 
 * You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
-* The soldiers, scientists, and engineers you can have on the Avenger are limited by the Crew Size cap. You can increase this limit by building upgrades in the **Crew Quarters** (room below the command deck)
+* Make sure you keep some soldiers in reserve. You never know when ADVENT might decide to launch a retaliatory strike
+* The soldiers, scientists, and engineers you can have are limited by the Avenger's Crew Size. You can increase this limit by building upgrades in the **Crew Quarters** (room below the command deck)
 
-# Mod features
+# Mod Features
 
 ## Covert Actions
 
