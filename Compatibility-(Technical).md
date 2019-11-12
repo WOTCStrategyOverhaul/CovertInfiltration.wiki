@@ -20,9 +20,8 @@ Now this next step will vary depending on the type of the item. If it's a primar
 
 `Requirements=(RequiredTechs[0]="Coilguns", RequiredEngineeringScore=10, bVisibleIfPersonnelGatesNotMet=true)`
 
-`Costs=(ResourceCosts[0]=(ItemTemplateName="Supplies", Quantity=18), ResourceCosts[1]=(ItemTemplateName="AlienAlloy", 
+`Costs=(ResourceCosts[0]=(ItemTemplateName="Supplies", Quantity=18), ResourceCosts[1]=(ItemTemplateName="AlienAlloy", Quantity=3), ResourceCosts[2]=(ItemTemplateName="EleriumDust", Quantity=3))`
 
-Quantity=3), ResourceCosts[2]=(ItemTemplateName="EleriumDust", Quantity=3))`
 The exact values of the resources will depend on your personal preference. I like to take the original cost of the item and divide by 6. Hopefully the mod you're adapting will have its schematic costs and tech requirements somewhere in its config files so you can copy and paste into here, but that's far from guaranteed. You may need to dig around the script files.
 
 ## Step 5:
