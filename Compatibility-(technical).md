@@ -6,10 +6,10 @@ First things first, check if someone's already made a compatibility 'bridge' for
 
 Provided somebody has not, you can make a local bridge for your own use. An item bridge consists of three elements: Making the item finite, changing the item's cost, and assigning Covertness and Deterrence values to the item. 
 
-## STEP 1:
+## Step 1:
 Find the Config folder in Covert Infiltration's mod directory. Inside that, open up XComInfiltration.ini and XComStrategyTuning.ini. If you are adapting a primary or secondary weapon item, you'll also need XComWeaponTuning. To better handle multiple text files at once, I highly recommend installing Notepad++.
 
-## STEP 2:
+## Step 2:
 Open up the files of the mod you are adapting and find the datanames of the item you want to make finite. The location of the datanames can be most easily found inside Localization/XComGame.int. You can find them by looking for lines that have square brackets (what we call header lines), for example `[AssaultRifle_CG X2WeaponTemplate]`. In that case, AssaultRifle_CG is the dataname. The actual name the player sees will be somewhere below the header line - here, this is the dataname for the Coil Rifle from Long War 2.
 
 ## Step 3:
