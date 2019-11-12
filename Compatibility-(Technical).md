@@ -17,8 +17,12 @@ Inside XComInfiltration.ini, find the header `[CovertInfiltration.X2Helper_Infil
 
 ## Step 4:
 Now this next step will vary depending on the type of the item. If it's a primary or secondary weapon, you'll need to go to XComWeaponTuning. If it's any other type of item like a grenade, medikit, or armor, you will use XComStrategyTuning again. Now that we've made the item buildable in engineering, we need to give it requirements and costs. Create a header line at the bottom of the file like so: `[AssaultRifle_CG X2WeaponTemplate]` the second part of the header depends on the type of the item. Look in your mod's XComGame.int to find the correct template type. Underneath the header, create two lines that look something like this:
+
 `Requirements=(RequiredTechs[0]="Coilguns", RequiredEngineeringScore=10, bVisibleIfPersonnelGatesNotMet=true)`
-`Costs=(ResourceCosts[0]=(ItemTemplateName="Supplies", Quantity=18), ResourceCosts[1]=(ItemTemplateName="AlienAlloy", Quantity=3), ResourceCosts[2]=(ItemTemplateName="EleriumDust", Quantity=3))`
+
+`Costs=(ResourceCosts[0]=(ItemTemplateName="Supplies", Quantity=18), ResourceCosts[1]=(ItemTemplateName="AlienAlloy", 
+
+Quantity=3), ResourceCosts[2]=(ItemTemplateName="EleriumDust", Quantity=3))`
 The exact values of the resources will depend on your personal preference. I like to take the original cost of the item and divide by 6. Hopefully the mod you're adapting will have its schematic costs and tech requirements somewhere in its config files so you can copy and paste into here, but that's far from guaranteed. You may need to dig around the script files.
 
 ## Step 5:
