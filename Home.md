@@ -13,6 +13,7 @@ Welcome to the Covert Infiltration wiki! Note that until the mod is released on 
 * Time to complete a Covert Action now increases the more people and heavier gear you bring
 * The more people and better gear you bring, the lower the chances of triggering risks
 * The risk chance UI is now in 5 breakpoints instead of 3
+* Risk chances increase with Force Level, up to double the base values
 * There is now a Geoscape nameplate for ongoing Covert Actions, as well as an expiration bar (for those that expire)
 * Ongoing Covert Actions can now be canceled for intel cost. Doing so requires Avenger to fly to the operation site. Furthermore, you also lose the opportunity (except for Golden Path CAs, like the Chosen hunts)
 * Ambushes can now take place on non-abandoned plot types
@@ -37,9 +38,10 @@ Welcome to the Covert Infiltration wiki! Note that until the mod is released on 
 
 * SitReps have been completely reworked. For infiltration missions, there is no more random roll
 * Infiltrations can have special risks - "flat risks". They aren't negated by bringing better gear and if triggered, add a negative SitRep to the mission
-* Infiltrating above 100% gives bonuses in 33% steps. The first bonus will always remove the risks (if present)
-* The bonuses (except for risk removal) are positive SitReps
+* Infiltrating above 100% gives bonuses in 25% steps. The third bonus will remove the negative sitrep (if present)
+* The other bonuses (and the risk removal bonus if there was no risk) grant positive SitReps
 * For assault missions, there is a 50/50 chance to not get any SitReps or get 1 risk and 1 tier 1 bonus
+* For all missions, there is a base 50% chance to have an environmental sitrep, such as more explosive objects or the Lost
 * **TODO: document individual SitReps**
 
 ## Activity Chains
@@ -61,6 +63,7 @@ Welcome to the Covert Infiltration wiki! Note that until the mod is released on 
 
 ## Facilities
 
+* The Avenger starts the game with one scientist and one engineer already on board
 * Resistance Ring no longer deals with the Covert Actions, instead building it unlocks Resistance Orders
 * When the Ring is built for the first time, you are able to assign orders instantly (no need to wait for supply drop). This is one time bonus
 * Staffing an engineer in the Ring now unlocks an additional wildcard order slot
@@ -79,10 +82,11 @@ Welcome to the Covert Infiltration wiki! Note that until the mod is released on 
 
 ## Misc
 
-* In-game tutorial for new features
+* In-game tutorial for all new features, can disable through Mod Config Menu
 * Tutorial and L&A campaign options are disabled when CI is enabled
 * Full controller support
-* New opportunities on Geoscape use WOTC's notifications UI instead of a full popup, making it less annoying
+* Many options tweakable in Mod Config Menu
+* New opportunities on Geoscape use WOTC's notifications UI instead of a full popup
 * The cost of hiring rookies has been doubled across the board
 * The starting soldier count has been upped to 16
 * The Avenger now has a crew size limit that can be increased by building upgrades in the Crew Quarters
@@ -91,5 +95,5 @@ Welcome to the Covert Infiltration wiki! Note that until the mod is released on 
 
 # Notes
 
-* You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape
+* You are not supposed to attempt every opportunity you get on the Geoscape. You **will not be able** to attempt every opportunity you get on the Geoscape, so pick your targets
 * Make sure you keep some soldiers in reserve. You never know when ADVENT might decide to launch a retaliatory strike
