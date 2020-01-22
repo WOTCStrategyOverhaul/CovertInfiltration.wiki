@@ -8,7 +8,7 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 * No Low Profile (SitRep is removed)
 * Guarantee Third Parties (breaks last overinfiltration bonus)
 * Surgical SitRep Fix (SitRep is removed)
-* Detailed Soldier Lists (doesn't support custom status functionality yet, working with mod author to remedy this)
+* Tactical Armory UI (crashes the game)
 
 Note about mods with/about SitReps: due to massive changes in how SitReps are handled in CI, it's quite possible that many of them will either not work at all or will not work as expected
 
@@ -18,6 +18,7 @@ Mods that may technically work, but do not fit with the balance and theme of CI.
 * Light Strategy Changes (conflicting sitrep system may throw things out of whack)
 * Mission: Prison Break (mission is not connected to normal spawning system and could result in unbalanced campaigns)
 * A Better Barracks (makes too many sweeping changes to the economy)
+* Detailed Soldier Lists (has some small UI issues, working with mod author to remedy this)
 
 # Recommended mods
 Mods that fit well both technically and thematically with CI.
