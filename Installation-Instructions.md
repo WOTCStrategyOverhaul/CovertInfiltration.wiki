@@ -12,7 +12,7 @@ When the mod leaves the Beta stage, it will published on the Steam Workshop. How
 ## Installation of main mod
 
 1) Download the zipped mod from the [releases](https://github.com/WOTCStrategyOverhaul/CovertInfiltration/releases) section, as well as the linked highlander build/zip.
-2) Extract the zips into `[steam install folder]\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods`. If the `Mods` folder doesn't exist, create it. It should look like this (note that the path and folder names must be exact):
+2) Extract the zips into `[steam install folder]\steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods`. If the `Mods` folder doesn't exist, create it. If your highlander folders have `final-release` or `more-logging` at the end of their names, then you need to go into those folders and drag the inner folder out of them. It should look like this (note that the filepath and folder names must be exact or you will crash):
 
 ![](https://i.imgur.com/aXWU5BZ.png)
 
