@@ -2,7 +2,6 @@
 Mods that will not operate well with CI and may cause technical issues. Do not use these.
 
 * Long War of the Chosen (obviously)
-* Instant Avenger Menus (crashes the game)
 * Immersive Strategy Layer (crashes the game)
 * Multiple Covert Actions (integrated)
 * No Low Profile (SitRep is removed)
