@@ -16,7 +16,6 @@ Mods that may technically work, but do not fit with the balance and theme of CI.
 * Light Strategy Changes (conflicting sitrep system may throw things out of whack)
 * Mission: Prison Break (mission is not connected to normal spawning system and could result in unbalanced campaigns)
 * A Better Barracks (makes too many sweeping changes to the economy)
-* Detailed Soldier Lists (has some small UI issues, working with mod author to remedy this)
 
 # Recommended mods
 Mods that fit well both technically and thematically with CI.
