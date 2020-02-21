@@ -27,3 +27,13 @@ Mods that fit well both technically and thematically with CI.
 ***
 
 You can contribute to this list by informing us of your findings on Discord
+
+***
+
+> Please make CI compatible with mod XYZ!
+
+Considering that CI is an overhaul, we will not be implementing compatibility with other mods - the core CI mod will be kept "clean". However, we would gladly cooperate with mod authors to add any necessary hooks or config entries to make it easier for other authors to implement CI compatibility in their mods
+
+> But the author of mod XYZ isn't interested in compatibility!
+
+In that case, you are free to take their role and implement a "bridge" - a mod that sits between CI and XYZ and makes the necessary changes to one of them (or both) to make them compatible. You can find instructions for common cases [here](https://github.com/WOTCStrategyOverhaul/CovertInfiltration/wiki/Compatibility-(Technical)).
