@@ -1,4 +1,14 @@
-When the mod leaves the Beta stage, it will published on the Steam Workshop. However, until then, you will need to install it manually.
+# WORKSHOP INSTALLATION
+
+* Uninstall any previous versions of Covert Infiltration and especially the Highlander that you have installed locally
+* **WOTC** DLC is required, **TLP** DLC is recommended but not necessary
+* **Unsubscribe** from [X2WOTCCommunityHighlander](https://steamcommunity.com/workshop/filedetails/?id=1134256495) and [[BETA] X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257)
+* Subscribe to [Covert Infiltration Beta 3](https://steamcommunity.com/sharedfiles/filedetails/?id=2135314482) and all its dependencies
+* If you have the **AH** DLC then subscribe to [Alien Hunters Highlander Plugin](https://steamcommunity.com/sharedfiles/filedetails/?id=2126773442)
+
+# MANUAL INSTALLATION
+
+Out of date, to use with Beta 3 simply repeat this process with every submod (Living Space, Prototype Armoury, etc)
 
 ## Prepare dependencies
 
@@ -32,7 +42,7 @@ Bridge mods are installed the same way as the main mod. This is how your `Mods` 
 * While we are in the Beta stage, we make changes to how state is tracked internally. This will break workshop saves, as it pushes updates automatically to everyone
 * The current published Highlander doesn't include all features required for this mod to work. Additionally, we may need to add new features to the Highlander during the development and we cannot afford waiting for a new release
 
-### Why is TLE required?
+### Why is TLP required?
 
 It isn't a hard requirement, but the game will spew out a lot of warnings if it's absent. We are planning to make it completely optional in next releases
 
