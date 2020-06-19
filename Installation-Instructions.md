@@ -1,6 +1,7 @@
 # WORKSHOP INSTALLATION
 
 * Uninstall any previous versions of Covert Infiltration and especially the Highlander that you have installed locally (delete them from your Mods folder)
+* Install the [Alternative Mod Launcher](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Installation), because Firaxis recently updated the vanilla launcher and it's having some problems.
 * **WOTC** DLC is required, **TLP** DLC is recommended but not necessary
 * **Unsubscribe** from [X2WOTCCommunityHighlander](https://steamcommunity.com/workshop/filedetails/?id=1134256495) and [[BETA] X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257)
 * Subscribe to [Covert Infiltration Beta 3](https://steamcommunity.com/sharedfiles/filedetails/?id=2135314482) and all its dependencies
