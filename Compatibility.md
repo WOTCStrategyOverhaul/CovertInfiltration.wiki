@@ -7,6 +7,7 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 * No Low Profile (SitRep is removed)
 * Guarantee Third Parties (breaks last overinfiltration bonus)
 * Surgical SitRep Fix (SitRep is removed)
+* Sensible Mission Penalties (unnecessary)
 
 Note about mods with/about SitReps: due to massive changes in how SitReps are handled in CI, it's quite possible that many of them will either not work at all or will not work as expected
 
