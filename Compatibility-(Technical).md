@@ -34,12 +34,19 @@ That's basically it, you just need to repeat steps 2 to 5 with every item you wi
 Go into Covert Infiltration's Config folder and open XComInfiltration.ini and find the `[CovertInfiltration.X2InfiltrationMod]` header. Underneath will be a bunch of blocks of `+InfilModifiers=`. The DataName field is the internal name of the element that this line is referencing. The InfilHoursAdded field is how many hours this element adds to a Covert Action or Covert Infiltration duration timer. The RiskReductionPercent field is how lessened the risk trigger chance is when this element is in the squad. Finally, the ModifyType field is what kind of element it is - item, ability, character, or category. If ModifyType is missing, then the element is assumed to be an item.
 
 ## Items
-Add a line for your item: `+InfilModifiers=(DataName="AssaultRifle_CG", InfilHoursAdded=12, RiskReductionPercent=5)`. You can look at the other entries in this file for some ideas on how to score these values. Generally, both values go up with heavier equipment, but InfilHoursAdded stays the same throughout tech level while RiskReductionPercent increases with tech level.
+Add a line for your item, just like in this example:
+
+`+InfilModifiers=(DataName="AssaultRifle_CG", InfilHoursAdded=12, RiskReductionPercent=5)`
+
+You can look at the other entries in this file for some ideas on how to score these values. Generally, both values go up with heavier equipment, but InfilHoursAdded stays the same throughout tech level while RiskReductionPercent increases with tech level.
 
 ## Other Elements
 Adding stats for non-item gameplay elements is very similar to items, except you add the ModifyType field at the end. Here's a few examples:
+
 `+InfilModifiers=(DataName="SPARKSoldier", InfilHoursAdded=30, RiskReductionPercent=15, ModifyType=eIMT_Character)`
+
 `+InfilModifiers=(DataName="Phantom", InfilHoursAdded=-9, RiskReductionPercent=0, ModifyType=eIMT_Ability)`
+
 `+InfilModifiers=(DataName="grenade", InfilHoursAdded=0, RiskReductionPercent=2, ModifyType=eIMT_Category)`
 
 # Custom infiltration risks
