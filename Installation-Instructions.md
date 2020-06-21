@@ -2,13 +2,13 @@
 
 Starting with CI Beta 3 we decided to switch to workshop's new "unlisted" option for distribution of the beta versions (note: if you prefer local installation, we still upload the ZIPs in GitHub releases). 
 
-* Uninstall any previous versions of Covert Infiltration and especially the Highlander that you have installed locally (**delete** them from your Mods folder)
+* Uninstall any previous versions of Covert Infiltration, its dependencies, and especially the Highlander that you have installed locally (**delete** them from your Mods folder)
 * Install the [Alternative Mod Launcher](https://github.com/X2CommunityCore/xcom2-launcher/wiki/Installation), because Firaxis recently updated the vanilla launcher and it's having some problems.
 
 ### Highlander
 
 * **Unsubscribe** from [X2WOTCCommunityHighlander](https://steamcommunity.com/workshop/filedetails/?id=1134256495) and [[BETA] X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257)
-* Subscribe to our version of the Highlander: [normal](https://steamcommunity.com/sharedfiles/filedetails/?id=2122546411) or [debug/more logging](https://steamcommunity.com/sharedfiles/filedetails/?id=2122552537). It is based on v1.21.1 beta CHL, so **all mods that require beta or normal CHL will work properly**
+* Subscribe to our custom Highlander, either [normal mode](https://steamcommunity.com/sharedfiles/filedetails/?id=2122546411) or [debug mode](https://steamcommunity.com/sharedfiles/filedetails/?id=2122552537). Our highlander has everything the v1.21.1 beta highlander does, which means **all mods that require beta or normal highlander will work properly**
 * If you have the **Alien Hunters** DLC then subscribe to [Alien Hunters Highlander Plugin](https://steamcommunity.com/sharedfiles/filedetails/?id=2126773442)
 
 ### Covert Infiltration
