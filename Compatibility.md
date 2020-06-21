@@ -6,6 +6,7 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 * Multiple Covert Actions (integrated)
 * No Low Profile (SitRep is removed)
 * Guarantee Third Parties (breaks last overinfiltration bonus)
+* Multiple SitReps Guaranteed (probably breaks something)
 * Surgical SitRep Fix (SitRep is removed)
 
 Note about mods with/about SitReps: due to massive changes in how SitReps are handled in CI, it's quite possible that many of them will either not work at all or will not work as expected
