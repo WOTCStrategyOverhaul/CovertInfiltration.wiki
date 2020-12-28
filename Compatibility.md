@@ -9,6 +9,7 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 * Multiple SitReps Guaranteed (conflicting SitRep system)
 * Surgical SitRep Fix (SitRep is removed)
 * Alien Side Goals (breaks dark events)
+* Grim Horizon Fix (causes dark events to trigger earlier than you can finish the counter chain)
 
 # Integrated Mods
 Mods whose functionality has already been implemented inside the mod in the brackets. These mods are unnecessary and should not be used when playing with the mod in brackets.
@@ -17,6 +18,8 @@ Mods whose functionality has already been implemented inside the mod in the brac
 * Multiple Covert Actions (Covert Infiltration)
 * Sensible Mission Penalties (Covert Infiltration)
 * Remove Weapon Upgrades (Prototype Armoury)
+* Sabotage Covert Action Rebalance (Covert Infiltration)
+* More Resistance Ops (Covert Infiltration)
 
 # Discouraged Mods
 Mods that may technically work, but do not fit with the balance and theme of CI.
