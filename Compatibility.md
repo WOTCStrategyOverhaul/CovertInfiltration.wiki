@@ -3,7 +3,6 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 
 * Long War of the Chosen (obviously)
 * Immersive Strategy Layer (crashes the game)
-* Multiple Covert Actions (integrated)
 * No Low Profile (SitRep is removed)
 * Guarantee Third Parties (conflicting SitRep system)
 * Multiple SitReps Guaranteed (conflicting SitRep system)
@@ -15,6 +14,7 @@ Mods that will not operate well with CI and may cause technical issues. Do not u
 # Integrated Mods
 Mods whose functionality has already been implemented inside the mod in the brackets. These mods are unnecessary and should not be used when playing with the mod in brackets.
 
+* Multiple Covert Actions (Covert Infiltration)
 * Hours Instead Of Days (Covert Infiltration)
 * Multiple Covert Actions (Covert Infiltration)
 * Sensible Mission Penalties (Covert Infiltration)
