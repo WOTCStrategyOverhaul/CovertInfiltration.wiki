@@ -16,7 +16,6 @@ Mods whose functionality has already been implemented inside the mod in the brac
 
 * Multiple Covert Actions (Covert Infiltration)
 * Hours Instead Of Days (Covert Infiltration)
-* Multiple Covert Actions (Covert Infiltration)
 * Sensible Mission Penalties (Covert Infiltration)
 * Remove Weapon Upgrades (Prototype Armoury)
 * Sabotage Covert Action Rebalance (Covert Infiltration)
