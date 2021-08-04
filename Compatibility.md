@@ -28,6 +28,7 @@ Mods that may technically work, but do not fit with the balance and theme of CI.
 * Mission: Prison Break (mission is not connected to normal spawning system and could result in unbalanced campaigns)
 * Covert Action Missions (same as above)
 * A Better Barracks (makes too many sweeping changes to the economy)
+* Sensor Fences (breaks the custom gatecrasher, but is fine to use after that)
 
 # Recommended Mods
 Mods that fit well both technically and thematically with CI.
