@@ -1,4 +1,4 @@
-Welcome to the Covert Infiltration wiki! Note that until the mod is released on Workshop the wiki should be considered work-in-progress and may lag behind the updates
+**Note**: this list has not been consistently maintained and while the general picture is correct, some detail may be inaccurate or missing.
 
 # Mod Features
 
